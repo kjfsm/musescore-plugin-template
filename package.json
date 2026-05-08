@@ -1,0 +1,25 @@
+{
+  "name": "musescore-plugin-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple MuseScore 4 plugin template using TypeScript",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rm -rf dist",
+    "changeset": "changeset",
+    "version": "changeset version",
+    "release": "pnpm build && changeset tag"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.27.0",
+    "@kjfsm/musescore-plugin-sdk-types": "^0.0.2",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
