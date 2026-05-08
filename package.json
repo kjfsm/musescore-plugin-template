@@ -1,6 +1,6 @@
 {
   "name": "musescore-plugin-template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A simple MuseScore 4 plugin template using TypeScript",
   "type": "module",
