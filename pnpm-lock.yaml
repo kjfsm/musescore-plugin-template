@@ -1,0 +1,32 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@kjfsm/musescore-plugin-sdk-types':
+        specifier: ^0.0.2
+        version: 0.0.2
+      typescript:
+        specifier: ^5.7.0
+        version: 5.9.3
+
+packages:
+
+  '@kjfsm/musescore-plugin-sdk-types@0.0.2':
+    resolution: {integrity: sha512-XCYSDx/+k4bdFOcQ24Oyh10HC+7JYtv50hZr3rHshS1MDbz9BQnNBKlNqba4i3C4HU3sfA3D+Ei1dGMW5tx0ww==}
+
+  typescript@5.9.3:
+    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
+
+snapshots:
+
+  '@kjfsm/musescore-plugin-sdk-types@0.0.2': {}
+
+  typescript@5.9.3: {}
