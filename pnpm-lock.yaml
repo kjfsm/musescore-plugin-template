@@ -12,11 +12,11 @@ importers:
         specifier: ^2.27.0
         version: 2.31.0(@types/node@12.20.55)
       '@kjfsm/musescore-plugin-sdk-types':
-        specifier: ^0.0.2
-        version: 0.0.2
+        specifier: ^1.0.0
+        version: 1.0.0
       typescript:
-        specifier: ^5.7.0
-        version: 5.9.3
+        specifier: ^6.0.3
+        version: 6.0.3
 
 packages:
 
@@ -88,8 +88,8 @@ packages:
       '@types/node':
         optional: true
 
-  '@kjfsm/musescore-plugin-sdk-types@0.0.2':
-    resolution: {integrity: sha512-XCYSDx/+k4bdFOcQ24Oyh10HC+7JYtv50hZr3rHshS1MDbz9BQnNBKlNqba4i3C4HU3sfA3D+Ei1dGMW5tx0ww==}
+  '@kjfsm/musescore-plugin-sdk-types@1.0.0':
+    resolution: {integrity: sha512-Q/epCnjOWJlQPytO1vib83KZDNXWj0WiC/Q9L1yG989V1tnk8lzJK+QPb/Ow11rHZmD5u71fl0MOlVZT9bufkg==}
 
   '@manypkg/find-root@1.1.0':
     resolution: {integrity: sha512-mki5uBvhHzO8kYYix/WRy2WX8S3B5wdVSc9D6KcU5lQNglP2yt58/VfLuAK49glRXChosY8ap2oJ1qgma3GUVA==}
@@ -385,8 +385,8 @@ packages:
     resolution: {integrity: sha512-65P7iz6X5yEr1cwcgvQxbbIw7Uk3gOy5dIdtZ4rDveLqhrdJP+Li/Hx6tyK0NEb+2GCyneCMJiGqrADCSNk8sQ==}
     engines: {node: '>=8.0'}
 
-  typescript@5.9.3:
-    resolution: {integrity: sha512-jl1vZzPDinLr9eUt3J/t7V6FgNEw9QjvBPdysz9KfQDD41fQrC2Y4vKQdiaUpFT4bXlb1RHhLpp8wtm6M5TgSw==}
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
     engines: {node: '>=14.17'}
     hasBin: true
 
@@ -553,7 +553,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 12.20.55
 
-  '@kjfsm/musescore-plugin-sdk-types@0.0.2': {}
+  '@kjfsm/musescore-plugin-sdk-types@1.0.0': {}
 
   '@manypkg/find-root@1.1.0':
     dependencies:
@@ -816,7 +816,7 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  typescript@5.9.3: {}
+  typescript@6.0.3: {}
 
   universalify@0.1.2: {}
 
