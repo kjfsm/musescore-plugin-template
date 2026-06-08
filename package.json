@@ -14,8 +14,8 @@
   },
   "devDependencies": {
     "@changesets/cli": "^2.27.0",
-    "@kjfsm/musescore-plugin-sdk-types": "^0.0.2",
-    "typescript": "^5.7.0"
+    "@kjfsm/musescore-plugin-sdk-types": "^1.0.0",
+    "typescript": "^6.0.3"
   },
   "engines": {
     "node": ">=20",
